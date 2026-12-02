@@ -1,0 +1,15 @@
+{
+  "state": "ALARM",
+  "alarm_id": "alm-006",
+  "alarm_name": "public-api-prod-5xx",
+  "namespace": "AWS/ApiGateway",
+  "metric_name": "5XXError",
+  "description": "5XXError rate on stage prod above 5 percent; canaries failing with 502.",
+  "dimensions": {
+    "ApiName": "public-api",
+    "Stage": "prod"
+  },
+  "metrics": {
+    "error_rate_percent": 7.5
+  }
+}

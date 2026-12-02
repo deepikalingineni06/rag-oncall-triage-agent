@@ -1,0 +1,16 @@
+{
+  "state": "ALARM",
+  "alarm_id": "alm-005",
+  "alarm_name": "email-outbound-queue-age",
+  "namespace": "AWS/SQS",
+  "metric_name": "ApproximateAgeOfOldestMessage",
+  "description": "Oldest message in email-outbound is 25 minutes old and messages are landing in the DLQ.",
+  "dimensions": {
+    "QueueName": "email-outbound"
+  },
+  "metrics": {
+    "oldest_message_age_sec": 1500,
+    "dlq_messages": 40,
+    "customer_facing": 0
+  }
+}

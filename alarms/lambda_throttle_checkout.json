@@ -1,0 +1,15 @@
+{
+  "state": "ALARM",
+  "alarm_id": "alm-002",
+  "alarm_name": "checkout-api-handler-throttled",
+  "namespace": "AWS/Lambda",
+  "metric_name": "Throttles",
+  "description": "Customer checkout handler rejecting invocations with TooManyRequestsException.",
+  "dimensions": {
+    "FunctionName": "checkout-api-handler"
+  },
+  "metrics": {
+    "throttles_per_min": 610,
+    "customer_facing": 1
+  }
+}

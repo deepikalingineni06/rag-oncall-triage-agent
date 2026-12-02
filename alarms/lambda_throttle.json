@@ -1,0 +1,15 @@
+{
+  "state": "ALARM",
+  "alarm_id": "alm-001",
+  "alarm_name": "orders-ingest-Throttles-high",
+  "namespace": "AWS/Lambda",
+  "metric_name": "Throttles",
+  "description": "Throttles above threshold for 5 datapoints on function orders-ingest.",
+  "dimensions": {
+    "FunctionName": "orders-ingest"
+  },
+  "metrics": {
+    "throttles_per_min": 240,
+    "customer_facing": 0
+  }
+}

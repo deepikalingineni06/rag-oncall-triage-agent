@@ -1,0 +1,14 @@
+{
+  "state": "ALARM",
+  "alarm_id": "alm-008",
+  "alarm_name": "edge-cert-days-to-expiry",
+  "namespace": "AWS/CertificateManager",
+  "metric_name": "DaysToExpiry",
+  "description": "TLS certificate for edge.example.net expires in 6 days and automatic renewal has failed.",
+  "dimensions": {
+    "CertificateArn": "arn:aws:acm:us-west-2:000000000000:certificate/example"
+  },
+  "metrics": {
+    "days_to_expiry": 6
+  }
+}

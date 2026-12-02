@@ -1,0 +1,15 @@
+{
+  "state": "ALARM",
+  "alarm_id": "alm-004",
+  "alarm_name": "carts-table-throttled-requests",
+  "namespace": "AWS/DynamoDB",
+  "metric_name": "ThrottledRequests",
+  "description": "ThrottledRequests on table carts. Consumed capacity is below provisioned; one partition key dominates.",
+  "dimensions": {
+    "TableName": "carts"
+  },
+  "metrics": {
+    "throttled_requests_per_min": 450,
+    "customer_facing": 0
+  }
+}

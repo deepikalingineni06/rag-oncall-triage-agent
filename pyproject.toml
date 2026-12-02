@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-oncall-triage-agent"
+version = "0.1.0"
+description = "RAG on-call triage agent: alarm in, severity + runbook + cited next actions out, or an explicit escalation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "langgraph>=1.0",
+  "pydantic>=2.6",
+  "scikit-learn>=1.3",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "uvicorn>=0.29"]
+llm = ["anthropic>=0.40"]
+dev = ["pytest>=8", "httpx>=0.27", "fastapi>=0.110"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+triage = ["runbooks/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

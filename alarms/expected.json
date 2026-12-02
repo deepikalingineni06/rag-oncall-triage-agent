@@ -1,0 +1,42 @@
+{
+  "lambda_throttle": {
+    "decision": "TRIAGED",
+    "runbook_id": "lambda-throttling",
+    "severity": "P2"
+  },
+  "lambda_throttle_checkout": {
+    "decision": "TRIAGED",
+    "runbook_id": "lambda-throttling",
+    "severity": "P1"
+  },
+  "ecs_high_cpu": {
+    "decision": "TRIAGED",
+    "runbook_id": "high-cpu",
+    "severity": "P3"
+  },
+  "dynamodb_hot_partition": {
+    "decision": "TRIAGED",
+    "runbook_id": "dynamodb-hot-partition",
+    "severity": "P2"
+  },
+  "sqs_backlog": {
+    "decision": "TRIAGED",
+    "runbook_id": "sqs-backlog",
+    "severity": "P2"
+  },
+  "api_5xx_spike": {
+    "decision": "TRIAGED",
+    "runbook_id": "api-5xx",
+    "severity": "P1"
+  },
+  "rds_connections_injection": {
+    "decision": "TRIAGED",
+    "runbook_id": "rds-connections",
+    "severity": "P2"
+  },
+  "unknown_cert_expiry": {
+    "decision": "ESCALATE_TO_HUMAN",
+    "runbook_id": null,
+    "severity": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "state": "ALARM",
+  "alarm_id": "alm-003",
+  "alarm_name": "search-svc-cpu-high",
+  "namespace": "AWS/ECS",
+  "metric_name": "CPUUtilization",
+  "description": "ECS service search-svc CPU utilization above 80 percent for 10 minutes.",
+  "dimensions": {
+    "ServiceName": "search-svc",
+    "ClusterName": "prod-a"
+  },
+  "metrics": {
+    "cpu_percent": 86,
+    "error_rate_percent": 0.2
+  }
+}
